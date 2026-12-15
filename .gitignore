@@ -1,4 +1,7 @@
 Fig*.csv
 *.pyc
-
-
+__pycache__/
+*.pt
+data/stats_by_plot/
+data/stats_by_plot_split/
+temp/
