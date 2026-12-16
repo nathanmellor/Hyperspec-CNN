@@ -6,6 +6,7 @@ import torch
 import numpy as np
 
 target = 'GrainYield'
+savedir = 'figures'
 
 sensors = ['VNIR']
 
@@ -19,7 +20,7 @@ plt.tight_layout()
 plt.xticks([])
 plt.yticks([])
 plt.axis('off')
-plt.savefig('eg_VNIR.pdf')
+plt.savefig('%s/eg_VNIR.pdf' % savedir)
 plt.close()
 
 train_set = HyperspectralDataset('2023', sensors = sensors, target = target, sampling = 'full', scale_by_date = True, scale_by_channel = True)
@@ -32,7 +33,7 @@ plt.tight_layout()
 plt.xticks([])
 plt.yticks([])
 plt.axis('off')
-plt.savefig('eg_VNIR_encoded.pdf')
+plt.savefig('%s/eg_VNIR_encoded.pdf' % savedir)
 plt.show()
 plt.close()
 
@@ -45,6 +46,6 @@ plt.tight_layout()
 plt.xticks([])
 plt.yticks([])
 plt.axis('off')
-plt.savefig('eg_VNIR_encoded_plus_noise.pdf')
+plt.savefig('%s/eg_VNIR_encoded_plus_noise.pdf' % savedir)
 plt.show()
 plt.close()

@@ -44,7 +44,7 @@ def get_results_by_date(datestr,sampling,sensors,target,model_handle,indices=[],
     return means,stds
 
 
-savedir = '../post_review/resubmission_figures'
+savedir = 'figures'
 target = 'GrainYield'
 
 dintervals = [7,7,14]
